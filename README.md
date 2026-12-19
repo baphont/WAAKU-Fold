@@ -10,9 +10,13 @@ WAAKU Fold is a multilingual display face by JC.WAAKU. A flat-topped A, lighter 
 
 ## 下載 · Downloads
 
-**SemiBold 600 · v0.223**　[桌面版 TTF](https://github.com/baphont/WAAKU-Fold/raw/refs/heads/main/WAAKUFold-SemiBold.ttf)　·　[網頁版 WOFF2](https://github.com/baphont/WAAKU-Fold/raw/refs/heads/main/WAAKUFold-SemiBold.woff2)
+**SemiBold 600 · v0.224**　[桌面版 TTF](https://github.com/baphont/WAAKU-Fold/raw/refs/heads/main/WAAKUFold-SemiBold.ttf)　·　[網頁版 WOFF2](https://github.com/baphont/WAAKU-Fold/raw/refs/heads/main/WAAKUFold-SemiBold.woff2)
 
-安裝 TTF 後，在軟體搜尋 **WAAKU Fold** 或 **WAAKU 方折體**。舊文件若使用 JC Four B 600，請手動改選新字型。這一版保留原有輪廓與字距，改用新的字型家族名稱。
+安裝 TTF 後，在軟體搜尋 **WAAKU Fold** 或 **WAAKU 方折體**。舊文件若使用 JC Four B 600，請手動改選新字型。0.224 加強了 25 個小寫字母和對應的全形字，讓英文字母混排的粗細更一致。小寫 i、所有大寫、數字和進位保持不變。
+
+[![WAAKU Fold mixed-case samples](lowercase.png)](https://waaku.jc-factory.net/)
+
+Version 0.224 brings the lowercase strokes closer to the capitals in weight. All advance widths stay the same. The lowercase i already matched the intended weight.
 
 The font covers 35,879 Unicode code points and contains 51,721 glyphs, including Traditional and Simplified Chinese, Bopomofo, Japanese, Korean and Latin. Traditional Chinese is the default for shared Han characters. Set the text language to select regional forms in applications that support OpenType `locl`.
 
@@ -46,9 +50,11 @@ The editable master includes the final outlines and OpenType layout data. You ca
 ```sh
 python -m pip install -r requirements.txt
 python build.py
+python release.py build
 ```
 
 - [layout.ttx](layout.ttx) contains glyph order, names, Unicode mappings, metrics, kerning and localized substitutions in fontTools XML.
+- [release.json](release.json) lists the version, pinned URLs, byte counts and SHA-256 hashes of the TTF, WOFF2 and license. The optional final command regenerates this file in the build directory. For a release, update the version in layout.ttx first. Use the manifest at build time and bundle the verified font for offline use.
 - [outlines.jsonl.xz](outlines.jsonl.xz) contains one JSON record per glyph. To edit, decompress it to `outlines.jsonl` next to [build.py](build.py). The builder uses that file when present. Each contour is a series of `[x, y, on_curve]` points. A component uses `[glyph_name, x_offset, y_offset, flags]`.
 - 修改前可用以下指令解壓字形。第三個數字為 1 時是輪廓上的點，0 代表二次曲線控制點。修改字寬時請同步調整 `layout.ttx` 中的 `hmtx`。
 

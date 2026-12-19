@@ -1,0 +1,27 @@
+{
+  "version": "0.224",
+  "family": "WAAKU Fold",
+  "weight": 600,
+  "postscript": "WAAKUFold-SemiBold",
+  "license": "OFL-1.1",
+  "files": {
+    "ttf": {
+      "name": "WAAKUFold-SemiBold.ttf",
+      "sha256": "9af5752f4d37c4e7c1b5eea7848cfc5a41f8d5a55403838268d2f5632ebc26ca",
+      "bytes": 16950036,
+      "url": "https://raw.githubusercontent.com/baphont/WAAKU-Fold/v0.224/WAAKUFold-SemiBold.ttf"
+    },
+    "woff2": {
+      "name": "WAAKUFold-SemiBold.woff2",
+      "sha256": "4463974b8841538eb09b26179cf001f84eb5e71bd2243d8a15d7aee9b015adf3",
+      "bytes": 8997844,
+      "url": "https://raw.githubusercontent.com/baphont/WAAKU-Fold/v0.224/WAAKUFold-SemiBold.woff2"
+    },
+    "license": {
+      "name": "OFL.txt",
+      "sha256": "bf0d1a3b30354901ad479b797771bc1a12b0d146866d62b702dbbb7352eca456",
+      "bytes": 4444,
+      "url": "https://raw.githubusercontent.com/baphont/WAAKU-Fold/v0.224/OFL.txt"
+    }
+  }
+}
