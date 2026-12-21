@@ -10,13 +10,13 @@ WAAKU Fold is a multilingual display face by JC.WAAKU. A flat-topped A, lighter 
 
 ## 下載 · Downloads
 
-**SemiBold 600 · v0.224**　[桌面版 TTF](https://github.com/baphont/WAAKU-Fold/raw/refs/heads/main/WAAKUFold-SemiBold.ttf)　·　[網頁版 WOFF2](https://github.com/baphont/WAAKU-Fold/raw/refs/heads/main/WAAKUFold-SemiBold.woff2)
+**SemiBold 600 · v0.225**　[桌面版 TTF](https://github.com/baphont/WAAKU-Fold/raw/refs/heads/main/WAAKUFold-SemiBold.ttf)　·　[網頁版 WOFF2](https://github.com/baphont/WAAKU-Fold/raw/refs/heads/main/WAAKUFold-SemiBold.woff2)
 
-安裝 TTF 後，在軟體搜尋 **WAAKU Fold** 或 **WAAKU 方折體**。舊文件若使用 JC Four B 600，請手動改選新字型。0.224 加強了 25 個小寫字母和對應的全形字，讓英文字母混排的粗細更一致。小寫 i、所有大寫、數字和進位保持不變。
+安裝 TTF 後，在軟體搜尋 **WAAKU Fold** 或 **WAAKU 方折體**。舊文件若使用 JC Four B 600，請手動改選新字型。0.225 讓大寫 S 與數字 5 在型號和小字中更容易辨認。S 採用斜中筆與左下切角，5 保留平頂和水平中筆。全形 Ｓ、５ 同步更新，所有字寬與字距保持不變。
 
 [![WAAKU Fold mixed-case samples](lowercase.png)](https://waaku.jc-factory.net/)
 
-Version 0.224 brings the lowercase strokes closer to the capitals in weight. All advance widths stay the same. The lowercase i already matched the intended weight.
+Version 0.225 distinguishes capital S from the digit 5 in model numbers and short labels. S has a diagonal spine and a cut lower terminal. The 5 has a flat top and a horizontal middle stroke. Fullwidth Ｓ and ５ follow the same design. Advance widths and kerning are unchanged.
 
 The font covers 35,879 Unicode code points and contains 51,721 glyphs, including Traditional and Simplified Chinese, Bopomofo, Japanese, Korean and Latin. Traditional Chinese is the default for shared Han characters. Set the text language to select regional forms in applications that support OpenType `locl`.
 
